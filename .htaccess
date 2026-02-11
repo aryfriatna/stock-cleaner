@@ -1,0 +1,11 @@
+# Nonaktifkan directory listing
+Options -Indexes
+
+# Blok akses langsung ke uploads
+RewriteEngine On
+RewriteRule ^uploads/ - [F,L]
+
+# Izinkan download file excel di outputs
+<FilesMatch "\.(xls|xlsx)$">
+    Require all granted
+</FilesMatch>

@@ -1,0 +1,23 @@
+2026-02-10 10:12:38 - Proses cleaning gagal. Cek file debug.log untuk detail. Error: Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+2026-02-10 10:38:36 - Proses cleaning gagal. Cek file debug.log untuk detail. Error: Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File 1 ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+
+=== Membersihkan File 2 ===
+Baris asli: 1131
+Baris bersih: 377
+Produk unik: 377
+2026-02-10 10:41:33 - Proses cleaning gagal. Cek file debug.log untuk detail. Error: Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91

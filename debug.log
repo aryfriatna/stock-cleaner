@@ -1,0 +1,145 @@
+2026-02-10 10:12:32
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770714752_8495.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770714752_8495.xlsx" single
+
+Return code: 1
+Output:
+Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+======================================================================
+
+2026-02-10 10:38:27
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770716307_8473.xls" "C:\xampp\htdocs\stock-cleaner/uploads/file2_1770716307_8473.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770716307_8473.xlsx" merge
+
+Return code: 1
+Output:
+Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File 1 ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+
+=== Membersihkan File 2 ===
+Baris asli: 1131
+Baris bersih: 377
+Produk unik: 377
+======================================================================
+
+2026-02-10 10:41:29
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770716489_8816.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770716489_8816.xlsx" single
+
+Return code: 1
+Output:
+Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+=== Membersihkan File ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+======================================================================
+
+2026-02-10 10:46:58
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770716818_6206.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770716818_6206.xlsx" single
+
+Return code: 0
+Output:
+
+=== Membersihkan File ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+
+[OK] Success!
+Total record: 91
+Produk unik: 91
+Warehouse GGS: 91 record
+======================================================================
+
+2026-02-10 10:48:08
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770716888_7189.xls" "C:\xampp\htdocs\stock-cleaner/uploads/file2_1770716888_7189.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770716888_7189.xlsx" merge
+
+Return code: 0
+Output:
+
+=== Membersihkan File 1 ===
+Baris asli: 1131
+Baris bersih: 377
+Produk unik: 377
+
+=== Membersihkan File 2 ===
+Baris asli: 273
+Baris bersih: 91
+Produk unik: 91
+
+[OK] Success!
+Total record: 409
+Produk unik: 409
+Warehouse GGS: 409 record
+======================================================================
+
+2026-02-10 11:48:43
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770720523_7906.xls" "C:\xampp\htdocs\stock-cleaner/uploads/file2_1770720523_7906.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770720523_7906.xlsx" merge
+
+Return code: 0
+Output:
+
+=== Membersihkan File 1 ===
+Baris asli: 1011
+Baris bersih: 387
+Produk unik: 312
+
+=== Membersihkan File 2 ===
+Baris asli: 2303
+Baris bersih: 1011
+Produk unik: 646
+
+[OK] Success!
+Total record: 1072
+Produk unik: 676
+Warehouse GS: 663 record
+Warehouse GGS: 409 record
+======================================================================
+
+2026-02-11 05:22:27
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770783747_4545.xls" "C:\xampp\htdocs\stock-cleaner/uploads/file2_1770783747_4545.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770783747_4545.xlsx" merge "13"
+
+Return code: 0
+Output:
+
+=== Membersihkan File 1 ===
+Baris asli: 1902
+Baris bersih: 634
+Produk unik: 634
+
+=== Membersihkan File 2 ===
+Baris asli: 888
+Baris bersih: 296
+Produk unik: 296
+
+[OK] Success!
+Total record: 663
+Produk unik: 663
+Warehouse GS: 663 record
+======================================================================
+
+2026-02-11 07:02:45
+Command: "C:/Users/Ari Friatna/AppData/Local/Programs/Python/Python313/python.exe" "C:\xampp\htdocs\stock-cleaner/clean_data.py" "C:\xampp\htdocs\stock-cleaner/uploads/file1_1770789765_9835.xls" "C:\xampp\htdocs\stock-cleaner/outputs/stock_clean_1770789765_9835.xlsx" single "12"
+
+Return code: 0
+Output:
+
+=== Membersihkan File ===
+Baris asli: 1902
+Baris bersih: 634
+Produk unik: 634
+
+[OK] Success!
+Total record: 634
+Produk unik: 634
+Warehouse GS: 634 record
+======================================================================
+

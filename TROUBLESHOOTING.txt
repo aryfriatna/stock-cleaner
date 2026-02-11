@@ -1,0 +1,159 @@
+=================================================================
+TROUBLESHOOTING GUIDE - Stock Balance Data Cleaner
+=================================================================
+
+ERROR: "Unexpected end of JSON input"
+=================================================================
+
+PENYEBAB:
+- Python tidak ditemukan di system
+- Python packages belum terinstall
+- Path Python salah
+
+SOLUSI:
+
+1. CEK PYTHON TERINSTALL:
+   Buka Command Prompt (CMD) dan ketik:
+   
+   python --version
+   
+   Atau:
+   
+   python3 --version
+   
+   Harus muncul versi Python (misal: Python 3.11.5)
+   
+   Jika tidak muncul, download & install Python dari:
+   https://www.python.org/downloads/
+
+2. INSTALL PYTHON PACKAGES:
+   Di Command Prompt, ketik:
+   
+   pip install pandas openpyxl
+   
+   Atau jika pip tidak dikenali:
+   
+   python -m pip install pandas openpyxl
+
+3. SETTING PATH PYTHON (jika perlu):
+   Edit file process.php, cari baris:
+   
+   $python_paths = [
+   
+   Tambahkan path Python Anda, misal:
+   
+   'C:\Users\YourName\AppData\Local\Programs\Python\Python311\python.exe',
+
+4. RESTART APACHE:
+   Setelah install Python packages, restart Apache di XAMPP
+
+5. TEST PYTHON DARI PHP:
+   Buat file test.php di folder stock-cleaner:
+   
+   <?php
+   exec('python --version 2>&1', $output);
+   echo '<pre>';
+   print_r($output);
+   echo '</pre>';
+   ?>
+   
+   Akses: http://localhost/stock-cleaner/test.php
+   Harus muncul versi Python
+
+=================================================================
+
+ERROR: "ModuleNotFoundError: No module named 'pandas'"
+=================================================================
+
+SOLUSI:
+   pip install pandas openpyxl
+   
+   Pastikan install di Python yang sama dengan yang dipakai PHP
+
+=================================================================
+
+ERROR: "Upload file gagal"
+=================================================================
+
+PENYEBAB:
+- File terlalu besar
+- Permission folder salah
+
+SOLUSI:
+
+1. CEK UKURAN FILE MAX:
+   Edit file php.ini (di XAMPP: C:\xampp\php\php.ini)
+   
+   Cari dan ubah:
+   upload_max_filesize = 50M
+   post_max_size = 50M
+   max_execution_time = 300
+   
+   Save, lalu restart Apache
+
+2. CEK PERMISSION FOLDER:
+   Folder uploads/ dan outputs/ harus writable
+   
+   Windows: Klik kanan folder → Properties → Security
+   Linux/Mac: chmod 777 uploads/ outputs/
+
+=================================================================
+
+ERROR: "File hasil tidak ditemukan"
+=================================================================
+
+SOLUSI:
+   1. Pastikan folder outputs/ ada dan writable
+   2. Cek error.log di folder stock-cleaner
+   3. Test Python script manual:
+      
+      python clean_data.py test.xlsx output.xlsx single
+
+=================================================================
+
+CARA DEBUG MANUAL:
+=================================================================
+
+1. CEK LOG ERROR:
+   File: stock-cleaner/error.log
+   Lihat error terakhir
+
+2. TEST UPLOAD MANUAL:
+   Upload file kecil (< 1MB) dulu
+   Jika berhasil, berarti masalah di ukuran file
+
+3. TEST PYTHON SCRIPT LANGSUNG:
+   Buka CMD, masuk ke folder stock-cleaner:
+   
+   cd C:\xampp\htdocs\stock-cleaner
+   python clean_data.py test.xls output.xlsx single
+   
+   Lihat error yang muncul
+
+4. CEK PERMISSION:
+   Pastikan folder uploads/ dan outputs/ tidak read-only
+
+=================================================================
+
+TIPS SUKSES:
+=================================================================
+
+✅ Gunakan file .xlsx (bukan .xls) jika memungkinkan
+✅ File size < 10MB untuk performa terbaik
+✅ Pastikan Python 3.8+ terinstall
+✅ Install pandas & openpyxl sebelum pakai app
+✅ Restart Apache setelah install/update packages
+
+=================================================================
+
+CONTACT SUPPORT:
+=================================================================
+
+Jika masih error setelah ikuti panduan ini:
+
+1. Ambil screenshot error
+2. Copy isi file error.log
+3. Note: Versi Python & OS yang digunakan
+4. Hubungi tim IT
+
+=================================================================
